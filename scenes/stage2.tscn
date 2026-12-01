@@ -331,6 +331,7 @@ text = "There are more of them"
 horizontal_alignment = 1
 
 [node name="Finish" type="Area2D" parent="." unique_id=1247388190]
+collision_mask = 2
 script = ExtResource("10_lbynx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Finish" unique_id=969102239]
