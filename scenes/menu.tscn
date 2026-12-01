@@ -211,8 +211,7 @@ theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 2
 theme_override_fonts/font = ExtResource("2_g3eks")
 theme_override_font_sizes/font_size = 90
-text = "Morning Star
-"
+text = "Lost knight"
 horizontal_alignment = 1
 vertical_alignment = 1
 
